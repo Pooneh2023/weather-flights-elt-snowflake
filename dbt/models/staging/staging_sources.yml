@@ -1,0 +1,18 @@
+version: 2
+
+sources:
+
+  - name: weather_data
+    database: ANALYTICS
+    schema: RAW
+    tables:
+      - name: weather_daily_raw
+      - name: weather_hourly_raw
+
+  - name: flights_data
+    database: ANALYTICS
+    schema: FLIGHTS
+    tables:
+      - name: flights
+      - name: airports
+      - name: regions

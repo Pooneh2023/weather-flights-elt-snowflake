@@ -1,0 +1,15 @@
+name: 'weather_flights'
+version: '1.0.0'
+
+profile: 'default'
+
+model-paths: ["models"]
+
+models:
+  weather_flights:          # must match `name:` above
+    staging:
+      +materialized: table
+    prep:
+      +materialized: table
+    mart:
+      +materialized: table

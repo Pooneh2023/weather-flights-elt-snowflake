@@ -1,0 +1,7 @@
+requests
+pandas
+python-dotenv
+python-dateutil
+sqlalchemy
+psycopg2-binary
+snowflake-connector-python[pandas]
