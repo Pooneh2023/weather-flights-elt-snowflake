@@ -96,4 +96,4 @@ The full list, with setup errors and their causes, is in [docs/learnings.md](doc
 ## Author
 
 **Pooneh Nezamabadi**, Data Engineering trainer and analytics engineer, Berlin  
-[LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE) · [GitHub](https://github.com/YOUR-USERNAME)
+[LinkedIn](https://www.linkedin.com/in/pooneh-nezamabadi/) · [GitHub](https://github.com/Pooneh2023)
